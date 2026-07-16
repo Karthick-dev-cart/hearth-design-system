@@ -1,7 +1,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import "@hearth/tokens/css";
-import "@hearth/ui/style.css";
+import "@karthickdesign/hearth-tokens/css";
+import "@karthickdesign/hearth-ui/style.css";
 import "./App.css";
 import App from "./App";
 

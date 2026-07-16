@@ -1,4 +1,4 @@
-import { tokens } from "@hearth/tokens";
+import { tokens } from "@karthickdesign/hearth-tokens";
 
 export function Spacing() {
   const space = tokens.space as Record<string, number>;

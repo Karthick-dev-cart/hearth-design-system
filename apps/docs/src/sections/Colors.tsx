@@ -1,4 +1,4 @@
-import { tokens } from "@hearth/tokens";
+import { tokens } from "@karthickdesign/hearth-tokens";
 
 function Scale({ name, scale }: { name: string; scale: Record<string, string> }) {
   return (

@@ -1,4 +1,4 @@
-import { tokens } from "@hearth/tokens";
+import { tokens } from "@karthickdesign/hearth-tokens";
 
 export function Typography() {
   const sizes = tokens.font.size as Record<string, { value: number; lineHeight: number }>;

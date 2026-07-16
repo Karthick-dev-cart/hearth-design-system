@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Alert, Avatar, Badge, Button, Card, Checkbox, Input, Switch, Textarea } from "@hearth/ui";
+import { Alert, Avatar, Badge, Button, Card, Checkbox, Input, Switch, Textarea } from "@karthickdesign/hearth-ui";
 
 export function Components() {
   const [loading, setLoading] = useState(false);

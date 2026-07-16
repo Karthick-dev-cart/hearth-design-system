@@ -9,8 +9,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@hearth/tokens": "*",
-    "@hearth/ui": "*",
+    "@karthickdesign/hearth-tokens": "*",
+    "@karthickdesign/hearth-ui": "*",
     "marked": "^13.0.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"

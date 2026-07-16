@@ -8,9 +8,9 @@
     "apps/*"
   ],
   "scripts": {
-    "tokens:build": "npm run build --workspace=@hearth/tokens",
+    "tokens:build": "npm run build --workspace=@karthickdesign/hearth-tokens",
     "dev": "npm run dev --workspace=@hearth/docs",
-    "build": "npm run tokens:build && npm run build --workspace=@hearth/ui && npm run build --workspace=@hearth/docs"
+    "build": "npm run tokens:build && npm run build --workspace=@karthickdesign/hearth-ui && npm run build --workspace=@hearth/docs"
   },
   "engines": {
     "node": ">=18"
