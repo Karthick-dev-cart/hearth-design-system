@@ -1,0 +1,18 @@
+{
+  "name": "hearth-design-system",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Hearth — a Claude-inspired design system: tokens, components, and rules.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "tokens:build": "npm run build --workspace=@hearth/tokens",
+    "dev": "npm run dev --workspace=@hearth/docs",
+    "build": "npm run tokens:build && npm run build --workspace=@hearth/ui && npm run build --workspace=@hearth/docs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

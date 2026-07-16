@@ -1,0 +1,34 @@
+{
+  "light": {
+    "background": "{color.neutral.50}",
+    "surface": "#FFFFFF",
+    "surfaceRaised": "#FFFFFF",
+    "border": "{color.neutral.200}",
+    "borderStrong": "{color.neutral.300}",
+    "textPrimary": "{color.neutral.900}",
+    "textSecondary": "{color.neutral.600}",
+    "textTertiary": "{color.neutral.500}",
+    "textOnAccent": "#FFFFFF",
+    "accent": "{color.clay.500}",
+    "accentHover": "{color.clay.600}",
+    "accentActive": "{color.clay.700}",
+    "accentSubtle": "{color.clay.50}",
+    "focusRing": "{color.clay.400}"
+  },
+  "dark": {
+    "background": "{color.neutral.950}",
+    "surface": "{color.neutral.900}",
+    "surfaceRaised": "{color.neutral.800}",
+    "border": "{color.neutral.800}",
+    "borderStrong": "{color.neutral.700}",
+    "textPrimary": "{color.neutral.50}",
+    "textSecondary": "{color.neutral.300}",
+    "textTertiary": "{color.neutral.400}",
+    "textOnAccent": "#FFFFFF",
+    "accent": "{color.clay.400}",
+    "accentHover": "{color.clay.300}",
+    "accentActive": "{color.clay.200}",
+    "accentSubtle": "{color.clay.900}",
+    "focusRing": "{color.clay.400}"
+  }
+}

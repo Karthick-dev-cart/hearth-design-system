@@ -1,0 +1,8 @@
+.textarea {
+  composes: input from "../Input/Input.module.css";
+  height: auto;
+  min-height: 96px;
+  padding: var(--space-xs) var(--space-sm);
+  resize: vertical;
+  font-family: var(--font-family-body);
+}
