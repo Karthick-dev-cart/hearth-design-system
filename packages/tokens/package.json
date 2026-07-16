@@ -1,6 +1,6 @@
 {
   "name": "@karthickdesign/hearth-tokens",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Design tokens for the Hearth design system — the single source of truth.",
   "license": "MIT",
   "repository": {
